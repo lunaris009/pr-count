@@ -1,0 +1,17 @@
+{
+  "CaptureRegion": {
+    "Left": 1450,
+    "Top": 760,
+    "Width": 440,
+    "Height": 250
+  },
+  "PollIntervalMs": 500,
+  "EventCooldownSeconds": 4,
+  "NicknameCooldownSeconds": 25,
+  "NotificationSeconds": 5,
+  "EventRegex": "(?i)\\b(?:eliminated|elimination)\\b\\s*[:\\-]?\\s*(.+)$",
+  "PrUrlTemplate": "",
+  "PrJsonPath": "pr",
+  "ApiKeyHeader": "",
+  "ApiKeyValue": ""
+}
